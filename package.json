@@ -1,0 +1,1 @@
+{"description":"What Your Phone Battery Really Thinks of You: one deadpan line from a battery at 3%","engines":{"node":">=22"},"keywords":["makefun","one-line","battery","phone"],"license":"MIT","name":"u-hamsyh-what-your-phone-battery-really-thinks-of-you-e6ba9db1","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
