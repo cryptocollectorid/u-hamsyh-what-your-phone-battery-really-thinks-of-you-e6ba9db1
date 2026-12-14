@@ -16,6 +16,8 @@ node main.ts
 
 No dependencies. Requires Node 22+. Creates `/output/` if needed and writes the line as UTF-8 to `/output/entry.txt` (falling back to `./output/entry.txt` if `/output` is not writable locally).
 
+Before writing, the program asserts the entry mentions `3%` exactly once, is a single line and a single sentence, and is within 25 words / 200 characters; after writing, it reads the file back and compares it byte-for-byte. Counts are printed to stderr (`verified: 101 characters, 19 words (limit 25), 1 sentence, '3%' present, 101 bytes`), so stdout and `entry.txt` contain only the line itself.
+
 ## License
 
 MIT
